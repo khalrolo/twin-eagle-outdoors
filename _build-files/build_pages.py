@@ -326,7 +326,7 @@ contact+=header('contact.html')+f'''
 </section>
 <section class="section section-mid">
   <div class="wrap">
-    <div class="head center"><span class="eyebrow reveal">FAQ</span><h2 class="reveal">Common questions.</h2></div>
+    <div class="head center"><span class="eyebrow reveal">FAQ</span><h2 class="reveal one-line">Common Questions</h2></div>
     <div class="faq">{faqhtml}</div>
   </div>
 </section>
