@@ -10,7 +10,7 @@
     buttons.forEach(b => b.classList.toggle('active', b.dataset.filter === cat));
     tiles.forEach(t => t.classList.add('fade'));
     setTimeout(() => {
-      tiles.forEach(t => t.classList.toggle('hide', cat !== 'all' && t.dataset.cat !== cat));
+      tiles.forEach(t => t.classList.toggle('hide', cat !== 'all' && !t.dataset.cat.split(' ').includes(cat)));
       visible = tiles.filter(t => !t.classList.contains('hide'));
       requestAnimationFrame(() => visible.forEach((t,i) => setTimeout(() => t.classList.remove('fade'), Math.min(i,14) * 35)));
     }, 250);
